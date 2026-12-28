@@ -27,6 +27,7 @@
 |---|---|---|
 | 현대자동차그룹 Borzoi | 내보낸 CSV의 열이 밀리던 문제 수정, E2E 테스트 수정 | 병합 [#9](https://github.com/hyundaimotorgroup/hmg-borzoi/pull/9) [#10](https://github.com/hyundaimotorgroup/hmg-borzoi/pull/10) |
 | 전자정부 표준프레임워크 | Spring Batch 5에서 결과 파일이 비던 문제, 기본 DB의 SQL 오류 수정 | 병합 [#291](https://github.com/eGovFramework/egovframe-runtime/pull/291) [#100](https://github.com/eGovFramework/egovframe-template-simple-backend/pull/100) [#101](https://github.com/eGovFramework/egovframe-template-simple-backend/pull/101) |
+| MQTTnet | HomeFlow에서 쓰는 MQTT 라이브러리의 세션 유지 옵션 설명 보완 | 병합 [#2312](https://github.com/dotnet/MQTTnet/pull/2312) |
 | Woodpecker CI | 일부 브랜치가 목록에서 빠지던 문제 수정 | 리뷰 대기 [#7791](https://github.com/woodpecker-ci/woodpecker/pull/7791) |
 
 #### 교육 · 수상 · 자격
